@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-11-30</title>
+      <description># Episode Summary
+
+This episode breaks down the widening gap between AI labs&apos; safety rhetoric and concrete commitments, as OpenAI&apos;s vague pacing statement contrasts sharply with Anthropic&apos;s detailed governance framework. On the science front, AI is moving beyond productivity tool into genuine research territory—solving historical mysteries, discovering novel chemical reactions, and optimizing quantum algorithms in ways human intuition wouldn&apos;t explore. The practical angle covers Databricks&apos; security-focused investments and data modeling challenges that will define the next generation of AI applications in real-world business operations.</description>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-11-30.mp3" length="4216320" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-11-30.mp3</guid>
+      <itunes:duration>264</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-11-27</title>
       <description># Episode Summary
 
