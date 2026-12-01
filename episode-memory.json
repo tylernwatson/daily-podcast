@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-11-30",
+      "summary": "# Episode Summary\n\nThis episode breaks down the widening gap between AI labs' safety rhetoric and concrete commitments, as OpenAI's vague pacing statement contrasts sharply with Anthropic's detailed governance framework. On the science front, AI is moving beyond productivity tool into genuine research territory—solving historical mysteries, discovering novel chemical reactions, and optimizing quantum algorithms in ways human intuition wouldn't explore. The practical angle covers Databricks' security-focused investments and data modeling challenges that will define the next generation of AI applications in real-world business operations.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-11-27",
       "summary": "# Episode Summary\n\nThis episode covers three major stories reshaping AI infrastructure and governance: Nvidia faces mounting pressure from U.S. export restrictions on Southeast Asian chip shipments combined with S&P's threat of a credit downgrade over governance concerns and \"key man\" risk around CEO Jensen Huang. OpenAI is quietly tightening access by merging its Chat and Work products with unified usage caps, signaling mounting pressure to manage compute costs even for paying customers. A new research paper on \"Context Scaling\" reframes AI failures not as model limitations but as state availability problems, suggesting that ensuring agents have the right information at decision time is the real frontier for deployed AI systems.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-11",
       "summary": "# Episode Summary\n\nDatabricks launches a significantly upgraded version of Genie, its enterprise AI agent, adding autonomous workflow management and semantic business understanding through Genie Ontology—a major step toward practical AI agents in production environments. OpenAI crosses a historic $10 billion in quarterly revenue (a 50% jump from Q2), signaling that enterprise AI spending is scaling beyond pilots, while Google DeepMind continues its aggressive release pace with breakthroughs in genomics, robotics dexterity, and AI agents discovering an unmapped Maya pyramid in satellite data.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-10",
-      "summary": "# Episode Summary\n\nThis episode covers four major AI industry stories: Anthropic's launch of Claude Meetings, a new enterprise productivity tool that embeds Claude directly into workplace workflows to take notes, draft plans, and pull real-time data; a reported affair involving Nvidia CEO Jensen Huang and alleged Chinese spy with significant national security implications for GPU supply chains; Google's multi-release Tuesday featuring Gemini 4 Carbon, Gemini 2 Flash, AlphaProof Code for software verification, and new confidential training TPUs; and Databricks' UCDataset feature that accelerates GPU training directly on Unity Catalog data, plus agentic AI integrations for sales and marketing teams. The",
       "keyTopics": []
     }
   ]
