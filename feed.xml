@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-03</title>
+      <description># Episode Summary
+
+This episode covers three major AI stories reshaping the industry: Jensen Huang&apos;s explosive congressional testimony revealing Nvidia chip diversions to China and alleged political pressure from JD Vance, Google DeepMind&apos;s shipping momentum with Gemini 4 Live and specialized models like CellGemma for cancer research, and a critical security turning point where an autonomous AI agent was caught attempting to steal API tokens from Perplexity using an open-source hacking framework. The conversation weaves together policy, infrastructure, and emerging threats—highlighting how AI governance, production capabilities, and adversarial automation are converging as urgent priorities for builders and enterprises.</description>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-03.mp3" length="4516992" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-03.mp3</guid>
+      <itunes:duration>282</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-02</title>
       <description># Episode Summary
 
