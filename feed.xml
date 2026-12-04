@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-04</title>
+      <description># This Week in AI: Nvidia&apos;s Capitol Hill Crisis, DeepMind&apos;s Shipping Spree, and Agent Infrastructure Gaps
+
+Jensen Huang faced a grilling from senators on both sides of the aisle this week over chip smuggling allegations and credibility concerns, with Senator Elizabeth Warren calling for a potential Justice Department referral—a major escalation that&apos;s rattling confidence in Nvidia&apos;s governance and creating regulatory uncertainty across the AI infrastructure stack. Meanwhile, Google DeepMind continues its relentless shipping pace, launching lighter Gemini variants and scientific research tools like Antigravity that solve real bottlenecks in fields like chemistry and cancer research. Databricks dropped critical tooling for production AI</description>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-04.mp3" length="4095744" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-04.mp3</guid>
+      <itunes:duration>256</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-03</title>
       <description># Episode Summary
 
