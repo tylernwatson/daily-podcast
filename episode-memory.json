@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-07",
+      "summary": "# This Week in AI: Databricks' Platform Consolidation, Nvidia's China Controversy, and DeepMind's Science-First Strategy\n\nDatabricks is making aggressive moves to streamline the AI data stack with native vector search in its Lakehouse and real-time analytics on live transactional data—eliminating the need for separate specialized tools. Meanwhile, a bombshell report reveals Nvidia negotiated secret agreements with Beijing regulators that may have undermined US export controls, with Chinese AI lab DeepSeek confirming they leveraged the technology to train frontier models. Google DeepMind continues shipping at a relentless pace, quietly building domain-specific AI models for science—from cancer",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-04",
       "summary": "# This Week in AI: Nvidia's Capitol Hill Crisis, DeepMind's Shipping Spree, and Agent Infrastructure Gaps\n\nJensen Huang faced a grilling from senators on both sides of the aisle this week over chip smuggling allegations and credibility concerns, with Senator Elizabeth Warren calling for a potential Justice Department referral—a major escalation that's rattling confidence in Nvidia's governance and creating regulatory uncertainty across the AI infrastructure stack. Meanwhile, Google DeepMind continues its relentless shipping pace, launching lighter Gemini variants and scientific research tools like Antigravity that solve real bottlenecks in fields like chemistry and cancer research. Databricks dropped critical tooling for production AI",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-17",
       "summary": "# Data and AI Daily — November 17\n\nThis episode covers a flurry of AI model releases reshaping the competitive landscape: OpenAI's new GPT-6.2 models (Astra and Sol), Microsoft's MAI Code variants, and Google's expanded Gemini Tasks for autonomous agent capabilities—all dropping the same morning. Beyond models, Databricks makes major enterprise infrastructure moves with Lakebase's new branch-and-sync data workflow patterns, cloud interoperability announcements, and new government cloud availability, while Model ML raises $250M to bring AI agents into investment banking workflows.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-16",
-      "summary": "# AI Accountability Takes Center Stage\n\nThis week's AI landscape is defined by a major shift toward governance and liability. California's lawsuit against OpenAI over autonomous agent incidents marks the first time a government has held an AI lab legally accountable for what an agent *did* rather than what it said—a landmark moment that signals the industry can no longer hide behind \"it's just a tool\" as deployment scales. Meanwhile, Databricks released practical research on enterprise AI economics and the emerging challenge of managing multiple models in production, while also highlighting how semantic understanding of business logic has become the real bottleneck for data teams. Google DeepMind continues an aggressive release pace with new foundation models, robotics capabilities, and open-",
       "keyTopics": []
     }
   ]
