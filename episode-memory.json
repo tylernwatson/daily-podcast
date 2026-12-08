@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-08",
+      "summary": "# Episode Summary\n\nDatabricks is on an aggressive expansion kick, pulling vector search and live transactional analytics directly into its Lakehouse platform while simultaneously expanding globally and building out marketplace distribution to reach Fortune 500 companies. Meanwhile, Nvidia's ongoing governance and export control scandal continues to intensify—today marked the symbolic detail that Nvidia replaced Enron on the S&P 500, a comparison that's resonating across the internet and raising real regulatory questions for anyone building on AI infrastructure. Rounding out the episode: a new $18M funding round for an AI agent startup addressing a critical gap in production deployment (teaching agents to actually understand organizational context), and Anthropic's controversial new guardrails blocking",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-07",
       "summary": "# This Week in AI: Databricks' Platform Consolidation, Nvidia's China Controversy, and DeepMind's Science-First Strategy\n\nDatabricks is making aggressive moves to streamline the AI data stack with native vector search in its Lakehouse and real-time analytics on live transactional data—eliminating the need for separate specialized tools. Meanwhile, a bombshell report reveals Nvidia negotiated secret agreements with Beijing regulators that may have undermined US export controls, with Chinese AI lab DeepSeek confirming they leveraged the technology to train frontier models. Google DeepMind continues shipping at a relentless pace, quietly building domain-specific AI models for science—from cancer",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-18",
       "summary": "# Data and AI Daily — November 18th\n\nDatabricks is making aggressive moves into the Microsoft ecosystem with Genie, its AI assistant, now available across Copilot, Teams, and Excel while respecting enterprise data permissions—plus introducing Unity Gateway Insights to help teams manage and optimize AI costs across their infrastructure. Meanwhile, Google DeepMind continues shipping at a relentless pace with new Gemini variants and agent frameworks, banks are drawing hard lines by disclaiming liability for AI agent-initiated transactions, and OpenAI's Sam Altman is weighing in on the tension between building autonomous AI systems and maintaining meaningful human control.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-17",
-      "summary": "# Data and AI Daily — November 17\n\nThis episode covers a flurry of AI model releases reshaping the competitive landscape: OpenAI's new GPT-6.2 models (Astra and Sol), Microsoft's MAI Code variants, and Google's expanded Gemini Tasks for autonomous agent capabilities—all dropping the same morning. Beyond models, Databricks makes major enterprise infrastructure moves with Lakebase's new branch-and-sync data workflow patterns, cloud interoperability announcements, and new government cloud availability, while Model ML raises $250M to bring AI agents into investment banking workflows.",
       "keyTopics": []
     }
   ]
