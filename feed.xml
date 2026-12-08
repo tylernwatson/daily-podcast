@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-07</title>
+      <description># This Week in AI: Databricks&apos; Platform Consolidation, Nvidia&apos;s China Controversy, and DeepMind&apos;s Science-First Strategy
+
+Databricks is making aggressive moves to streamline the AI data stack with native vector search in its Lakehouse and real-time analytics on live transactional data—eliminating the need for separate specialized tools. Meanwhile, a bombshell report reveals Nvidia negotiated secret agreements with Beijing regulators that may have undermined US export controls, with Chinese AI lab DeepSeek confirming they leveraged the technology to train frontier models. Google DeepMind continues shipping at a relentless pace, quietly building domain-specific AI models for science—from cancer</description>
+      <pubDate>Mon, 07 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-07.mp3" length="4201536" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-07.mp3</guid>
+      <itunes:duration>263</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-04</title>
       <description># This Week in AI: Nvidia&apos;s Capitol Hill Crisis, DeepMind&apos;s Shipping Spree, and Agent Infrastructure Gaps
 
