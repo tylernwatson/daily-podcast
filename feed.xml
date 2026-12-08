@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-08</title>
+      <description># Episode Summary
+
+Databricks is on an aggressive expansion kick, pulling vector search and live transactional analytics directly into its Lakehouse platform while simultaneously expanding globally and building out marketplace distribution to reach Fortune 500 companies. Meanwhile, Nvidia&apos;s ongoing governance and export control scandal continues to intensify—today marked the symbolic detail that Nvidia replaced Enron on the S&amp;P 500, a comparison that&apos;s resonating across the internet and raising real regulatory questions for anyone building on AI infrastructure. Rounding out the episode: a new $18M funding round for an AI agent startup addressing a critical gap in production deployment (teaching agents to actually understand organizational context), and Anthropic&apos;s controversial new guardrails blocking</description>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-08.mp3" length="4180416" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-08.mp3</guid>
+      <itunes:duration>261</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-07</title>
       <description># This Week in AI: Databricks&apos; Platform Consolidation, Nvidia&apos;s China Controversy, and DeepMind&apos;s Science-First Strategy
 
