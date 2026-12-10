@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-09</title>
+      <description># Episode Summary
+
+Databricks made major waves with Lakehouse RT, enabling real-time analytics directly on live transactional data without ETL pipelines—potentially reshaping the competitive landscape for data warehouses like Redshift and Snowflake. Meanwhile, Nvidia filed a 10-Q full of compliance warnings about export controls and neocloud business risks while symbolically cutting CEO Jensen Huang&apos;s salary to one dollar, signaling mounting regulatory pressure on the company&apos;s supply chain and business model. The episode also covered promising funding rounds including Valkai&apos;s $1.5B AI drug discovery valuation and World Mechanics&apos; $30M raise for AI physical reasoning research, plus emerging security infrastructure plays like</description>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-09.mp3" length="4250496" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-09.mp3</guid>
+      <itunes:duration>266</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-08</title>
       <description># Episode Summary
 
