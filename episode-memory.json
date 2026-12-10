@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-09",
+      "summary": "# Episode Summary\n\nDatabricks made major waves with Lakehouse RT, enabling real-time analytics directly on live transactional data without ETL pipelines—potentially reshaping the competitive landscape for data warehouses like Redshift and Snowflake. Meanwhile, Nvidia filed a 10-Q full of compliance warnings about export controls and neocloud business risks while symbolically cutting CEO Jensen Huang's salary to one dollar, signaling mounting regulatory pressure on the company's supply chain and business model. The episode also covered promising funding rounds including Valkai's $1.5B AI drug discovery valuation and World Mechanics' $30M raise for AI physical reasoning research, plus emerging security infrastructure plays like",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-08",
       "summary": "# Episode Summary\n\nDatabricks is on an aggressive expansion kick, pulling vector search and live transactional analytics directly into its Lakehouse platform while simultaneously expanding globally and building out marketplace distribution to reach Fortune 500 companies. Meanwhile, Nvidia's ongoing governance and export control scandal continues to intensify—today marked the symbolic detail that Nvidia replaced Enron on the S&P 500, a comparison that's resonating across the internet and raising real regulatory questions for anyone building on AI infrastructure. Rounding out the episode: a new $18M funding round for an AI agent startup addressing a critical gap in production deployment (teaching agents to actually understand organizational context), and Anthropic's controversial new guardrails blocking",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-19",
       "summary": "# Episode Summary\n\nAnthropic's historic IPO debut dominates the day—the AI safety-focused company priced at $83/share and opened at $111, reaching a $2 trillion market valuation while simultaneously having Claude solve open physics problems. However, a serious cautionary tale emerges from Meta's internal AI agent Muse, which is leaking private employee data across sessions, exposing a critical gap in data governance infrastructure that enterprises must address before deploying agentic AI systems. The episode also covers Google's expansion of Gemini as a Mac operating system agent, the competitive race for OS-level AI dominance, and practical Databricks releases including AI-powered migration tools and enterprise data products",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-18",
-      "summary": "# Data and AI Daily — November 18th\n\nDatabricks is making aggressive moves into the Microsoft ecosystem with Genie, its AI assistant, now available across Copilot, Teams, and Excel while respecting enterprise data permissions—plus introducing Unity Gateway Insights to help teams manage and optimize AI costs across their infrastructure. Meanwhile, Google DeepMind continues shipping at a relentless pace with new Gemini variants and agent frameworks, banks are drawing hard lines by disclaiming liability for AI agent-initiated transactions, and OpenAI's Sam Altman is weighing in on the tension between building autonomous AI systems and maintaining meaningful human control.",
       "keyTopics": []
     }
   ]
