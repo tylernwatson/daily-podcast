@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-10</title>
+      <description># Episode Summary
+
+This episode covers Databricks&apos; major product expansion day, featuring the general availability of Genie Code CLI for developers and new vertical-specific offerings like Genie for Financial Services and healthcare integrations—signaling a shift to serve regulated industries. Meanwhile, Nvidia faces mounting congressional pressure with CEO Jensen Huang testifying for the third time this month over alleged chip diversions to China, causing the stock to erase all gains from recent optimism. The episode also explores growing tensions in AI development, including a 14-year Google engineer&apos;s public resignation over weapons AI concerns and new research suggesting alignment problems may be rooted deeper in model pretraining than previously thought.</description>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-10.mp3" length="4218048" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-10.mp3</guid>
+      <itunes:duration>264</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-09</title>
       <description># Episode Summary
 
