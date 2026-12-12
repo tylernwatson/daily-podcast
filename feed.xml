@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-11</title>
+      <description># Episode Summary
+
+This episode covers three major developments reshaping enterprise AI: Databricks&apos; new Instructed-Retriever-2 model consolidates retrieval, embedding, and reranking into a single system designed for agentic enterprise workflows—threatening specialized vector database competitors. Jensen Huang faces mounting congressional scrutiny over chip export controls and compliance issues, creating real uncertainty for AI infrastructure teams relying on Nvidia&apos;s supply chain. Meanwhile, OpenAI&apos;s GPT-6.3 Astra achieves near-parity performance with Claude&apos;s top model at one-quarter the cost, intensifying price-based competition in the frontier model market and signaling a shift toward ecosystem fit over raw capability.</description>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-11.mp3" length="4278336" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-11.mp3</guid>
+      <itunes:duration>267</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-10</title>
       <description># Episode Summary
 
