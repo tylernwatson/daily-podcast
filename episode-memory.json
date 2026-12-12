@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-11",
+      "summary": "# Episode Summary\n\nThis episode covers three major developments reshaping enterprise AI: Databricks' new Instructed-Retriever-2 model consolidates retrieval, embedding, and reranking into a single system designed for agentic enterprise workflows—threatening specialized vector database competitors. Jensen Huang faces mounting congressional scrutiny over chip export controls and compliance issues, creating real uncertainty for AI infrastructure teams relying on Nvidia's supply chain. Meanwhile, OpenAI's GPT-6.3 Astra achieves near-parity performance with Claude's top model at one-quarter the cost, intensifying price-based competition in the frontier model market and signaling a shift toward ecosystem fit over raw capability.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-10",
       "summary": "# Episode Summary\n\nThis episode covers Databricks' major product expansion day, featuring the general availability of Genie Code CLI for developers and new vertical-specific offerings like Genie for Financial Services and healthcare integrations—signaling a shift to serve regulated industries. Meanwhile, Nvidia faces mounting congressional pressure with CEO Jensen Huang testifying for the third time this month over alleged chip diversions to China, causing the stock to erase all gains from recent optimism. The episode also explores growing tensions in AI development, including a 14-year Google engineer's public resignation over weapons AI concerns and new research suggesting alignment problems may be rooted deeper in model pretraining than previously thought.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-23",
       "summary": "# Episode Summary\n\nThis episode covers three major AI and infrastructure stories reshaping the tech landscape. First, Anthropic launches Claude Ship, a new agentic tooling platform that automates not just code generation but the entire code review and approval workflow—raising important questions about liability and trust in production environments. Second, Jensen Huang's dramatic return to Nvidia as CEO signals stability for the AI compute market amid geopolitical tensions, as the U.S. government moves to blacklist Megaspeed and tighten China export restrictions. Finally, Databricks releases two significant updates: native Postgres streaming for real-time data pipelines and reference architectures across seventy industries—practical moves that translate lakehouse strategy into",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-20",
-      "summary": "# Friday, November 20th: Autonomous Agents, Platform Wars, and a Historic Math Claim\n\nThis episode covers Databricks' major push into autonomous data pipeline management with Genie ZeroOps going public beta—trained on 80,000 real customer incidents—plus their new semantic layer tools for ensuring AI accuracy in regulated industries. The show also explores the intensifying OS-level agent race, with Apple quietly entering a competitive field already occupied by Google, Anthropic, and OpenAI, while Nvidia navigates earnings calls and China export restrictions. As a bonus, we touch on a potentially historic claim: a mathematician's proof of the Generalized Riemann Hypothesis, one of math",
       "keyTopics": []
     }
   ]
