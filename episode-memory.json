@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-15",
+      "summary": "# Today's Episode Summary\n\nThis episode covers three major AI developments: a new security threat targeting coding agents through poisoned configuration files—exposing how tech debt creates attack surface area for AI-powered exploits—and Allstate's confirmation of an AI-driven cyberattack causing a major outage. On the investment side, Goodfire's $200M funding round signals serious enterprise demand for AI interpretability and compliance tools, particularly in regulated industries. Finally, Google and Nvidia both launched frontier decision models this week, marking a competitive shift toward specialized AI systems designed for multi-step reasoning and autonomous workflows rather than general-purpose chat.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-11",
       "summary": "# Episode Summary\n\nThis episode covers three major developments reshaping enterprise AI: Databricks' new Instructed-Retriever-2 model consolidates retrieval, embedding, and reranking into a single system designed for agentic enterprise workflows—threatening specialized vector database competitors. Jensen Huang faces mounting congressional scrutiny over chip export controls and compliance issues, creating real uncertainty for AI infrastructure teams relying on Nvidia's supply chain. Meanwhile, OpenAI's GPT-6.3 Astra achieves near-parity performance with Claude's top model at one-quarter the cost, intensifying price-based competition in the frontier model market and signaling a shift toward ecosystem fit over raw capability.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-24",
       "summary": "# Episode Summary\n\nThis episode breaks down major AI market movements, including Anthropic's stock stumble below its IPO price just one week after going public—a potential warning signal for AI startup valuations broadly. Google DeepMind meanwhile is shipping aggressively with four releases this week, including Gemini 4 variants and research on AI agents paired with formal verification for quantum algorithms. The team also highlights practical infrastructure work from Databricks on data modeling for agentic systems and cybersecurity warnings about AI-accelerated attacks exploiting unpatched vulnerabilities.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-23",
-      "summary": "# Episode Summary\n\nThis episode covers three major AI and infrastructure stories reshaping the tech landscape. First, Anthropic launches Claude Ship, a new agentic tooling platform that automates not just code generation but the entire code review and approval workflow—raising important questions about liability and trust in production environments. Second, Jensen Huang's dramatic return to Nvidia as CEO signals stability for the AI compute market amid geopolitical tensions, as the U.S. government moves to blacklist Megaspeed and tighten China export restrictions. Finally, Databricks releases two significant updates: native Postgres streaming for real-time data pipelines and reference architectures across seventy industries—practical moves that translate lakehouse strategy into",
       "keyTopics": []
     }
   ]
