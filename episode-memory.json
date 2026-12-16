@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-16",
+      "summary": "# Episode Summary\n\nDatabricks introduced Unity Ontology, a new semantic governance layer that addresses enterprise AI's real bottleneck: bridging the gap between what models understand linguistically and what they know about a business's specific concepts and operations. Meanwhile, the security and funding landscape reveals growing enterprise concern about agent safety—highlighted by Cyera's $1 billion funding round at a $20 billion valuation for agent behavior monitoring, alongside a wave of AI security acquisitions and emerging threats targeting AI-deployed systems.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-15",
       "summary": "# Today's Episode Summary\n\nThis episode covers three major AI developments: a new security threat targeting coding agents through poisoned configuration files—exposing how tech debt creates attack surface area for AI-powered exploits—and Allstate's confirmation of an AI-driven cyberattack causing a major outage. On the investment side, Goodfire's $200M funding round signals serious enterprise demand for AI interpretability and compliance tools, particularly in regulated industries. Finally, Google and Nvidia both launched frontier decision models this week, marking a competitive shift toward specialized AI systems designed for multi-step reasoning and autonomous workflows rather than general-purpose chat.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-25",
       "summary": "# Episode Summary\n\nThis episode covers a messy week in AI governance—from Anthropic CEO Dario Amodei defending the company's safety practices amid stock pressure to New York's new chatbot toy ban and state attorneys general challenging Character.AI's plan to auction off private user data from millions of accounts, including minors. On the infrastructure side, Google DeepMind continues its relentless shipping pace with four releases including Gemini 4 Neon and quantum algorithm research using AI agents paired with formal verification, while Databricks rolls out catalog metadata sharing and agentic data modeling guidance to help real-time systems operate reliably across multiple data platforms.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-24",
-      "summary": "# Episode Summary\n\nThis episode breaks down major AI market movements, including Anthropic's stock stumble below its IPO price just one week after going public—a potential warning signal for AI startup valuations broadly. Google DeepMind meanwhile is shipping aggressively with four releases this week, including Gemini 4 variants and research on AI agents paired with formal verification for quantum algorithms. The team also highlights practical infrastructure work from Databricks on data modeling for agentic systems and cybersecurity warnings about AI-accelerated attacks exploiting unpatched vulnerabilities.",
       "keyTopics": []
     }
   ]
