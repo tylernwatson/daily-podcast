@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-16</title>
+      <description># Episode Summary
+
+Databricks introduced Unity Ontology, a new semantic governance layer that addresses enterprise AI&apos;s real bottleneck: bridging the gap between what models understand linguistically and what they know about a business&apos;s specific concepts and operations. Meanwhile, the security and funding landscape reveals growing enterprise concern about agent safety—highlighted by Cyera&apos;s $1 billion funding round at a $20 billion valuation for agent behavior monitoring, alongside a wave of AI security acquisitions and emerging threats targeting AI-deployed systems.</description>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-16.mp3" length="3956352" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-16.mp3</guid>
+      <itunes:duration>247</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-15</title>
       <description># Today&apos;s Episode Summary
 
