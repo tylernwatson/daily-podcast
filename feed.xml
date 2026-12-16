@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-15</title>
+      <description># Today&apos;s Episode Summary
+
+This episode covers three major AI developments: a new security threat targeting coding agents through poisoned configuration files—exposing how tech debt creates attack surface area for AI-powered exploits—and Allstate&apos;s confirmation of an AI-driven cyberattack causing a major outage. On the investment side, Goodfire&apos;s $200M funding round signals serious enterprise demand for AI interpretability and compliance tools, particularly in regulated industries. Finally, Google and Nvidia both launched frontier decision models this week, marking a competitive shift toward specialized AI systems designed for multi-step reasoning and autonomous workflows rather than general-purpose chat.</description>
+      <pubDate>Tue, 15 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-15.mp3" length="4278720" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-15.mp3</guid>
+      <itunes:duration>267</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-11</title>
       <description># Episode Summary
 
