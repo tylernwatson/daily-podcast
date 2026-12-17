@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-17</title>
+      <description># The Data and AI Daily — December 17th
+
+Google DeepMind is accelerating model releases across specialized categories—from conversational and decision models to cyber defense—signaling a shift away from general-purpose chatbots toward a segmented AI portfolio built for autonomous workflows. Meanwhile, Databricks revealed they&apos;re running 700+ internal agentic automations on their Omnigent platform, demonstrating real-world credibility for AI-powered business processes at scale. On the regulatory front, Commerce Secretary Howard Lutnick faced Senate pressure over delays in blacklisting Nvidia&apos;s Megaspeed chip, escalating Capitol Hill scrutiny around export controls and GPU supply chain uncertainty.</description>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-17.mp3" length="4247616" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-17.mp3</guid>
+      <itunes:duration>265</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-16</title>
       <description># Episode Summary
 
