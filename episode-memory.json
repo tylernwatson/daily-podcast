@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-18",
+      "summary": "# Episode Summary\n\nThis episode covers three major AI developments shaping the industry: Databricks launched its Decisions API with claims of 28x faster and 10x cheaper performance than frontier LLMs, positioning itself as a specialized alternative for production decision-making workloads. Google DeepMind released six distinct specialized models this week—including conversational, cyber defense, decision-making, and music co-production variants—signaling a shift away from monolithic general-purpose models toward optimized portfolio strategies. OpenAI added live video chat to ChatGPT with full-duplex capability, while the broader landscape continues to fragment into specialized tools, raising important questions about benchmark reliability and real-world validation.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-17",
       "summary": "# The Data and AI Daily — December 17th\n\nGoogle DeepMind is accelerating model releases across specialized categories—from conversational and decision models to cyber defense—signaling a shift away from general-purpose chatbots toward a segmented AI portfolio built for autonomous workflows. Meanwhile, Databricks revealed they're running 700+ internal agentic automations on their Omnigent platform, demonstrating real-world credibility for AI-powered business processes at scale. On the regulatory front, Commerce Secretary Howard Lutnick faced Senate pressure over delays in blacklisting Nvidia's Megaspeed chip, escalating Capitol Hill scrutiny around export controls and GPU supply chain uncertainty.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-11-27",
       "summary": "# Episode Summary\n\nThis episode covers three major stories reshaping AI infrastructure and governance: Nvidia faces mounting pressure from U.S. export restrictions on Southeast Asian chip shipments combined with S&P's threat of a credit downgrade over governance concerns and \"key man\" risk around CEO Jensen Huang. OpenAI is quietly tightening access by merging its Chat and Work products with unified usage caps, signaling mounting pressure to manage compute costs even for paying customers. A new research paper on \"Context Scaling\" reframes AI failures not as model limitations but as state availability problems, suggesting that ensuring agents have the right information at decision time is the real frontier for deployed AI systems.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-26",
-      "summary": "# Episode Summary\n\nThis episode covers Nvidia's dual crisis—government-mandated chip export restrictions to Southeast Asia and S&P's potential credit downgrade citing governance and \"key man\" risk around CEO Jensen Huang—alongside Google DeepMind's relentless shipping pace with five major releases this week, including advances in AI-verified quantum algorithms and open weather model datasets. The conversation also explores emerging tensions in agentic AI (like Gmail's read-only MCP server to prevent unreviewed actions), signs of cost discipline across frontier labs, and Databricks' infrastructure rethinking around read replicas and data modeling for AI-powered customer platforms.",
       "keyTopics": []
     }
   ]
