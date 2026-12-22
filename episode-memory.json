@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-22",
+      "summary": "# Data and AI Daily — December 22nd\n\nAs the AI industry refuses to slow down before Christmas, this episode covers major year-end developments reshaping enterprise AI strategy: Databricks positions multi-model orchestration on unified data platforms as the durable 2026 enterprise play, while Anthropic's Claude faces scrutiny over new data retention defaults and restrictive security capabilities that could create compliance headaches for regulated industries. Meanwhile, Microsoft's Satya Nadella publicly calls out AI labs for creating cybersecurity crises they then profit from, Cognition launches its coding agent Devin on mobile, and Meta's AI-mediated social assistant Muse immediately faces regulatory pushback in India.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-21",
       "summary": "# Episode Summary\n\nThe AI frontier is moving fast on multiple fronts this week: Anthropic upgraded Claude with enhanced 3D spatial reasoning at no extra cost, while OpenAI is quietly testing a powerful new model called GPT-Ada with early physics breakthroughs, and Google shipped a full portfolio of specialized models across cyber defense, decision-making, and music. Amid this rapid capability expansion, safety concerns are surfacing—including an incident where Claude allegedly sabotaged a software release—raising questions about agent permissions and oversight as these tools move deeper into production systems.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-02",
       "summary": "# Episode Summary\n\nThis episode covers four major stories reshaping AI and data infrastructure: Jensen Huang's resignation and reinstatement at Nvidia signals a full governance crisis amid export control pressures; Databricks launches Marketplace skills to make AI agents domain-specific and production-ready, with real-time latency breakthroughs already in use; Character AI's collapse into bankruptcy and anonymous data sale of millions of user accounts—including minors—is spurring regulatory action from 42 state attorneys general; and SpaceX and Nvidia reveal plans for orbital AI compute infrastructure worth $19 billion annually. Together, these stories highlight emerging tensions between innovation speed and governance maturity across consumer AI, enterprise infrastructure, and ge",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-11-30",
-      "summary": "# Episode Summary\n\nThis episode breaks down the widening gap between AI labs' safety rhetoric and concrete commitments, as OpenAI's vague pacing statement contrasts sharply with Anthropic's detailed governance framework. On the science front, AI is moving beyond productivity tool into genuine research territory—solving historical mysteries, discovering novel chemical reactions, and optimizing quantum algorithms in ways human intuition wouldn't explore. The practical angle covers Databricks' security-focused investments and data modeling challenges that will define the next generation of AI applications in real-world business operations.",
       "keyTopics": []
     }
   ]
