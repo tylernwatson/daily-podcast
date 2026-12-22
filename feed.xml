@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-22</title>
+      <description># Data and AI Daily — December 22nd
+
+As the AI industry refuses to slow down before Christmas, this episode covers major year-end developments reshaping enterprise AI strategy: Databricks positions multi-model orchestration on unified data platforms as the durable 2026 enterprise play, while Anthropic&apos;s Claude faces scrutiny over new data retention defaults and restrictive security capabilities that could create compliance headaches for regulated industries. Meanwhile, Microsoft&apos;s Satya Nadella publicly calls out AI labs for creating cybersecurity crises they then profit from, Cognition launches its coding agent Devin on mobile, and Meta&apos;s AI-mediated social assistant Muse immediately faces regulatory pushback in India.</description>
+      <pubDate>Tue, 22 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-22.mp3" length="3821568" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-22.mp3</guid>
+      <itunes:duration>239</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-21</title>
       <description># Episode Summary
 
