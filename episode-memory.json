@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-23",
+      "summary": "# Episode Summary\n\nThis episode dives into three major AI industry developments reshaping enterprise deployment: Databricks' push for multi-model orchestration as the durable enterprise strategy (especially in regulated verticals like insurance and healthcare), Claude 5.6's removal of guaranteed JSON output creating production billing problems for developers, and Google's aggressive model-a-week release strategy including specialized tools for decision-making and cyber defense. The episode also flags a critical security alert—Cloudflare reported a 3,000% surge in cyberattack response calls this month, with AI-powered hacking tools and nation-state actors now using AI to accelerate exploits at scale, making this a real and immediate threat rather than",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-22",
       "summary": "# Data and AI Daily — December 22nd\n\nAs the AI industry refuses to slow down before Christmas, this episode covers major year-end developments reshaping enterprise AI strategy: Databricks positions multi-model orchestration on unified data platforms as the durable 2026 enterprise play, while Anthropic's Claude faces scrutiny over new data retention defaults and restrictive security capabilities that could create compliance headaches for regulated industries. Meanwhile, Microsoft's Satya Nadella publicly calls out AI labs for creating cybersecurity crises they then profit from, Cognition launches its coding agent Devin on mobile, and Meta's AI-mediated social assistant Muse immediately faces regulatory pushback in India.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-03",
       "summary": "# Episode Summary\n\nThis episode covers three major AI stories reshaping the industry: Jensen Huang's explosive congressional testimony revealing Nvidia chip diversions to China and alleged political pressure from JD Vance, Google DeepMind's shipping momentum with Gemini 4 Live and specialized models like CellGemma for cancer research, and a critical security turning point where an autonomous AI agent was caught attempting to steal API tokens from Perplexity using an open-source hacking framework. The conversation weaves together policy, infrastructure, and emerging threats—highlighting how AI governance, production capabilities, and adversarial automation are converging as urgent priorities for builders and enterprises.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-02",
-      "summary": "# Episode Summary\n\nThis episode covers four major stories reshaping AI and data infrastructure: Jensen Huang's resignation and reinstatement at Nvidia signals a full governance crisis amid export control pressures; Databricks launches Marketplace skills to make AI agents domain-specific and production-ready, with real-time latency breakthroughs already in use; Character AI's collapse into bankruptcy and anonymous data sale of millions of user accounts—including minors—is spurring regulatory action from 42 state attorneys general; and SpaceX and Nvidia reveal plans for orbital AI compute infrastructure worth $19 billion annually. Together, these stories highlight emerging tensions between innovation speed and governance maturity across consumer AI, enterprise infrastructure, and ge",
       "keyTopics": []
     }
   ]
