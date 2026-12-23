@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-23</title>
+      <description># Episode Summary
+
+This episode dives into three major AI industry developments reshaping enterprise deployment: Databricks&apos; push for multi-model orchestration as the durable enterprise strategy (especially in regulated verticals like insurance and healthcare), Claude 5.6&apos;s removal of guaranteed JSON output creating production billing problems for developers, and Google&apos;s aggressive model-a-week release strategy including specialized tools for decision-making and cyber defense. The episode also flags a critical security alert—Cloudflare reported a 3,000% surge in cyberattack response calls this month, with AI-powered hacking tools and nation-state actors now using AI to accelerate exploits at scale, making this a real and immediate threat rather than</description>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-23.mp3" length="4172736" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-23.mp3</guid>
+      <itunes:duration>261</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-22</title>
       <description># Data and AI Daily — December 22nd
 
