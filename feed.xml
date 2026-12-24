@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-24</title>
+      <description># Podcast Summary
+
+The AI industry shows no signs of slowing down even on Christmas Eve, with three major developments reshaping the competitive landscape: Nvidia is entering the frontier AI model business directly, potentially creating conflicts with its biggest customers like Microsoft and Google; Sam Altman is calling for a new federal AI safety agency, signaling growing concern about model capabilities; and Anthropic, despite its safety-focused brand, is reportedly run by tens of thousands of internal AI agents that humans struggle to oversee. Meanwhile, Databricks is pushing a multi-model orchestration strategy for production AI, Palo Alto Networks is acquiring security companies to defend against AI-powered attacks, and Google continues releasing specialized models across conversational,</description>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-24.mp3" length="4232448" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-24.mp3</guid>
+      <itunes:duration>265</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-23</title>
       <description># Episode Summary
 
