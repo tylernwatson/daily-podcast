@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-28</title>
+      <description># Episode Summary
+
+This episode covers four major AI industry developments closing out 2026: Claude faces a critical trust crisis as developers migrate away following security concerns and feature removals, while Google executes an aggressive specialization strategy with new Gemini models tailored for specific use cases like cyber defense. The conversation also digs into the operationalization gap between AI demos and production deployments—where data infrastructure and proprietary datasets matter more than model choice—and flags the geopolitical wildcard of Taiwan&apos;s chip supply chain as a potential reshaper of the entire AI infrastructure landscape. Finally, the hosts examine the existential challenge facing AI startups: how to build defensible products when frontier labs can ship competing features overnight.</description>
+      <pubDate>Mon, 28 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-28.mp3" length="4147776" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-28.mp3</guid>
+      <itunes:duration>259</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-25</title>
       <description># Episode Summary
 
