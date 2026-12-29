@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-29</title>
+      <description># Episode Summary
+
+As 2026 winds down, the AI industry faces a tale of two trajectories: Anthropic is experiencing significant trust erosion with developers over security feature removals and reliability concerns at a critical moment when enterprises are locking in 2027 vendor decisions, while Google is executing an aggressive specialized model strategy across conversational, security, and lightweight use cases. The broader landscape shows inference costs falling while frontier training costs soar—squeezing startups and consolidating power around well-capitalized labs, making proprietary data and vertical specialization the key survival strategies for independent AI companies in 2027.</description>
+      <pubDate>Tue, 29 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-29.mp3" length="4252224" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-29.mp3</guid>
+      <itunes:duration>266</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-28</title>
       <description># Episode Summary
 
