@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-30",
+      "summary": "# Episode Summary\n\nAs 2026 winds down, this episode covers three major tech developments: Databricks' new Genie Migrate Assessment tool, now generally available, which helps enterprises plan complex data warehouse migrations to the Lakehouse by assessing existing infrastructure and technical debt; Google's aggressive year-end model rollout including lightweight Gemini Helium, conversational Gemini Live Duplex, and enterprise-focused Gemini Titanium with built-in cybersecurity capabilities. The episode also explores a TechCrunch report revealing a gap between Meta's optimistic public AI narrative and a more cautious private stance from its AI leadership—a disconnect that should inform how enterprises approach AI strategy",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-29",
       "summary": "# Episode Summary\n\nAs 2026 winds down, the AI industry faces a tale of two trajectories: Anthropic is experiencing significant trust erosion with developers over security feature removals and reliability concerns at a critical moment when enterprises are locking in 2027 vendor decisions, while Google is executing an aggressive specialized model strategy across conversational, security, and lightweight use cases. The broader landscape shows inference costs falling while frontier training costs soar—squeezing startups and consolidating power around well-capitalized labs, making proprietary data and vertical specialization the key survival strategies for independent AI companies in 2027.",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-10",
       "summary": "# Episode Summary\n\nThis episode covers Databricks' major product expansion day, featuring the general availability of Genie Code CLI for developers and new vertical-specific offerings like Genie for Financial Services and healthcare integrations—signaling a shift to serve regulated industries. Meanwhile, Nvidia faces mounting congressional pressure with CEO Jensen Huang testifying for the third time this month over alleged chip diversions to China, causing the stock to erase all gains from recent optimism. The episode also explores growing tensions in AI development, including a 14-year Google engineer's public resignation over weapons AI concerns and new research suggesting alignment problems may be rooted deeper in model pretraining than previously thought.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-09",
-      "summary": "# Episode Summary\n\nDatabricks made major waves with Lakehouse RT, enabling real-time analytics directly on live transactional data without ETL pipelines—potentially reshaping the competitive landscape for data warehouses like Redshift and Snowflake. Meanwhile, Nvidia filed a 10-Q full of compliance warnings about export controls and neocloud business risks while symbolically cutting CEO Jensen Huang's salary to one dollar, signaling mounting regulatory pressure on the company's supply chain and business model. The episode also covered promising funding rounds including Valkai's $1.5B AI drug discovery valuation and World Mechanics' $30M raise for AI physical reasoning research, plus emerging security infrastructure plays like",
       "keyTopics": []
     }
   ]
