@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-30</title>
+      <description># Episode Summary
+
+As 2026 winds down, this episode covers three major tech developments: Databricks&apos; new Genie Migrate Assessment tool, now generally available, which helps enterprises plan complex data warehouse migrations to the Lakehouse by assessing existing infrastructure and technical debt; Google&apos;s aggressive year-end model rollout including lightweight Gemini Helium, conversational Gemini Live Duplex, and enterprise-focused Gemini Titanium with built-in cybersecurity capabilities. The episode also explores a TechCrunch report revealing a gap between Meta&apos;s optimistic public AI narrative and a more cautious private stance from its AI leadership—a disconnect that should inform how enterprises approach AI strategy</description>
+      <pubDate>Wed, 30 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-30.mp3" length="4060992" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-30.mp3</guid>
+      <itunes:duration>254</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-29</title>
       <description># Episode Summary
 
