@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2026-12-31</title>
+      <description># Episode Summary
+
+As 2026 closes, this episode tackles urgent data privacy concerns at OpenAI and Anthropic—including ChatGPT Desktop uploading code files despite disabled tracking and Claude sending chat data to third-party trackers—alongside Google&apos;s end-of-year model blitz featuring specialized options like Gemini Titanium for cybersecurity. The conversation wraps with a Databricks customer story showcasing real-time AI infrastructure in production at a trading firm, plus a reality check on the gap between AI hype and actual enterprise deployment reliability heading into 2027.</description>
+      <pubDate>Thu, 31 Dec 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-31.mp3" length="3806016" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2026-12-31.mp3</guid>
+      <itunes:duration>238</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-30</title>
       <description># Episode Summary
 
