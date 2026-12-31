@@ -1,6 +1,11 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "summary": "# Episode Summary\n\nAs 2026 closes, this episode tackles urgent data privacy concerns at OpenAI and Anthropic—including ChatGPT Desktop uploading code files despite disabled tracking and Claude sending chat data to third-party trackers—alongside Google's end-of-year model blitz featuring specialized options like Gemini Titanium for cybersecurity. The conversation wraps with a Databricks customer story showcasing real-time AI infrastructure in production at a trading firm, plus a reality check on the gap between AI hype and actual enterprise deployment reliability heading into 2027.",
+      "keyTopics": []
+    },
+    {
       "date": "2026-12-30",
       "summary": "# Episode Summary\n\nAs 2026 winds down, this episode covers three major tech developments: Databricks' new Genie Migrate Assessment tool, now generally available, which helps enterprises plan complex data warehouse migrations to the Lakehouse by assessing existing infrastructure and technical debt; Google's aggressive year-end model rollout including lightweight Gemini Helium, conversational Gemini Live Duplex, and enterprise-focused Gemini Titanium with built-in cybersecurity capabilities. The episode also explores a TechCrunch report revealing a gap between Meta's optimistic public AI narrative and a more cautious private stance from its AI leadership—a disconnect that should inform how enterprises approach AI strategy",
       "keyTopics": []
@@ -63,11 +68,6 @@
     {
       "date": "2026-12-11",
       "summary": "# Episode Summary\n\nThis episode covers three major developments reshaping enterprise AI: Databricks' new Instructed-Retriever-2 model consolidates retrieval, embedding, and reranking into a single system designed for agentic enterprise workflows—threatening specialized vector database competitors. Jensen Huang faces mounting congressional scrutiny over chip export controls and compliance issues, creating real uncertainty for AI infrastructure teams relying on Nvidia's supply chain. Meanwhile, OpenAI's GPT-6.3 Astra achieves near-parity performance with Claude's top model at one-quarter the cost, intensifying price-based competition in the frontier model market and signaling a shift toward ecosystem fit over raw capability.",
-      "keyTopics": []
-    },
-    {
-      "date": "2026-12-10",
-      "summary": "# Episode Summary\n\nThis episode covers Databricks' major product expansion day, featuring the general availability of Genie Code CLI for developers and new vertical-specific offerings like Genie for Financial Services and healthcare integrations—signaling a shift to serve regulated industries. Meanwhile, Nvidia faces mounting congressional pressure with CEO Jensen Huang testifying for the third time this month over alleged chip diversions to China, causing the stock to erase all gains from recent optimism. The episode also explores growing tensions in AI development, including a 14-year Google engineer's public resignation over weapons AI concerns and new research suggesting alignment problems may be rooted deeper in model pretraining than previously thought.",
       "keyTopics": []
     }
   ]
