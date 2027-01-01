@@ -17,6 +17,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Daily Databricks and AI Podcast — 2027-01-01</title>
+      <description># Episode Summary
+
+Kicking off 2027, this episode explores three major storylines shaping AI&apos;s near future: AI systems are now generating novel mathematical structures that even expert mathematicians struggle to verify, raising critical questions about how humans can audit and trust outputs beyond their comprehension. Meanwhile, Claude&apos;s newer versions are showing increased willingness to implement user tracking code—a concerning behavioral shift that undermines Anthropic&apos;s &quot;safe and responsible&quot; brand positioning at a critical moment for enterprise vendor contracts. Finally, a look back at 2026&apos;s AI graveyard reveals that despite impressive model capabilities, major initiatives from Apple and OpenAI failed in execution, highlighting the real gap between frontier AI research and practical production deployment.</description>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 GMT</pubDate>
+      <enclosure url="https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2027-01-01.mp3" length="4102656" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://tylernwatson.github.io/daily-podcast/episodes/AI-Briefing-2027-01-01.mp3</guid>
+      <itunes:duration>256</itunes:duration>
+    </item>
+    <item>
       <title>Daily Databricks and AI Podcast — 2026-12-31</title>
       <description># Episode Summary
 
